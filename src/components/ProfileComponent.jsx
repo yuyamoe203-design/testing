@@ -103,7 +103,7 @@ export const ProfileComponent = () => {
           </div>
           <div className="flex justify-between gap-x-8 mt-4 ml-3">
             <div className="flex flex-col items-center">
-              <p className="font-bold text-lg">24</p>
+              <p className="font-bold text-2xl ">24</p>
               <p className="text-gray-500 text-sm">posts</p>
             </div>
 
